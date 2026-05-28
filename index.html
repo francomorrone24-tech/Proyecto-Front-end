@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Gamer</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <h1 id="main-title">Tienda Gamer</h1>
+
+        <nav>
+            <ul class="nav-list">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#resenas">Reseñas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="banner">
+            <h2>Bienvenido a nuestra tienda</h2>
+
+            <p>
+                Encontrá productos gamers, accesorios y mucho más.
+            </p>
+
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=1200&auto=format&fit=crop"
+            alt="Setup gamer"
+            width="600">
+        </section>
+
+        <section id="productos">
+            <h2>Productos</h2>
+
+            <div class="productos-container">
+
+                <div class="card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1041/1041916.png"
+                    alt="Teclado"
+                    width="100">
+
+                    <h3>Teclado Gamer</h3>
+
+                    <p>Teclado mecánico RGB.</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/686/686589.png"
+                    alt="Mouse"
+                    width="100">
+
+                    <h3>Mouse Gamer</h3>
+
+                    <p>Mouse con luces RGB.</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3659/3659899.png"
+                    alt="Auriculares"
+                    width="100">
+
+                    <h3>Auriculares</h3>
+
+                    <p>Sonido envolvente para juegos.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="resenas">
+            <h2>Reseñas</h2>
+
+            <div class="grid-resenas">
+
+                <div class="resena">
+                    <h3>Juan</h3>
+                    <p>Muy buenos productos.</p>
+                </div>
+
+                <div class="resena">
+                    <h3>María</h3>
+                    <p>Excelente atención.</p>
+                </div>
+
+                <div class="resena">
+                    <h3>Lucas</h3>
+                    <p>La página funciona perfecto.</p>
+                </div>
+
+                <div class="resena">
+                    <h3>Sofía</h3>
+                    <p>Muy recomendable.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+
+            <form action="https://formspree.io/f/TU_ID"
+            method="POST"
+            target="_blank"
+            autocomplete="on">
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre">
+
+                <label for="email">Correo:</label>
+                <input type="email" id="email" name="email">
+
+                <label for="mensaje">Mensaje:</label>
+
+                <textarea id="mensaje"
+                name="mensaje"
+                rows="5"
+                cols="30"></textarea>
+
+                <input type="submit" value="Enviar">
+
+                <input type="reset" value="Limpiar">
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>2026 - Proyecto Front End</p>
+
+        <p>
+            <i class="fas fa-gamepad"></i>
+            Página creada para práctica
+        </p>
+    </footer>
+
+</body>
+</html>
